@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lead Tracker CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Lead Tracker CRM</h1>
+    <p>Manage Client Leads Efficiently</p>
+
+    <div class="form-box">
+        <input type="text" id="name" placeholder="Enter Client Name">
+
+        <input type="email" id="email" placeholder="Enter Email Address">
+
+        <input type="text" id="source" placeholder="Lead Source">
+
+        <select id="status">
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Converted">Converted</option>
+        </select>
+
+        <button onclick="addLead()">Save Lead</button>
+    </div>
+
+    <h2>Lead Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Client Name</th>
+                <th>Email Address</th>
+                <th>Lead Source</th>
+                <th>Current Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="leadTable">
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
